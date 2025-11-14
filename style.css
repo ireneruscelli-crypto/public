@@ -1,0 +1,15 @@
+h1 {color: rgb(184, 11, 11); font-family: monospace; font-size: 300%;}
+h2 {font-family: monospace;}
+h3 {font-family: monospace;}
+h2.navbar {background-color: rgb(53, 53, 53)}
+body {background-color: gray;}
+p {color: rgb(22, 18, 15); font-family: monospace;}
+ol {color: rgb(22, 18, 15); font-family: monospace;}
+li {color: rgb(22, 18, 15); font-family: monospace;}
+a:link {color: rgb(196, 3, 131);}
+a:visited {color: rgb(9, 90, 40);}
+a:hover {color: rgb(184, 11, 11); background-color: black;}
+a:active {color: blue;}
+img {margin-left: 2px;}
+hr {background-color: rgb(22, 18, 15); height: 5px;}
+* {cursor: url(https://cur.cursors-4u.net/others/oth-1/oth3.ani), url(https://cur.cursors-4u.net/others/oth-1/oth3.png), auto !important;}
